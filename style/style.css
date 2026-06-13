@@ -1,0 +1,59 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+nav{
+    background-color: rgba(255, 4, 46, 0.897);
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    margin: 0;
+
+}
+
+nav ul li a{
+    display: block;
+    color: rgb(0, 0, 0);
+    padding: 15px  25px;
+    font-family: "Cinzel", serif;
+    transition: background-color 0.4s;
+}
+
+nav ul li a:hover{
+    background-color: antiquewhite;
+}
+
+section{
+    width: 80%;
+    max-width: 100 px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: azure;
+}
+
+section article{
+    background-color: brown;
+    padding: 20px;
+    border-radius:27px ;
+    box-shadow: 0 4px 10px #140404;
+}
+
+section article header{
+    margin-bottom: 20px;
+    border-bottom: 2px;
+    padding-bottom: 10px;
+}
+section article header h1{
+    color: black;
+    text-align: center;
+    font-family: "Aref Ruqaa Ink";
+}
+section article figure{
+    display: flex;
+    justify-content: center;
+}
